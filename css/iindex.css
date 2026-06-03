@@ -12,7 +12,7 @@ body{
   display: flex;
   max-width: 1200px;
   margin: 0 auto;
-    padding: 20px 0;
+  padding: 20px 0;
 }
 .sidebar {
   width: 180px;
@@ -32,6 +32,7 @@ body{
   cursor: pointer;
   font-size: 18px;
   text-align: center;
+  color:#404040;
 }
 
 .category-list a:hover {
@@ -40,7 +41,7 @@ body{
 
 .category-list li.active a {
   color:white;
-  background-color:black;
+  background-color:#241408;
 }
 
 .article-list {
