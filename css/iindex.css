@@ -25,14 +25,16 @@ body{
   margin: 0;
 }
 
-.category-list a {
+.category-list a,
+.category-list a:link,
+.category-list a:visited {
   display: block;
-  text-decoration: none;
   padding: 12px 0;
   cursor: pointer;
   font-size: 18px;
   text-align: center;
-  color:#404040;
+  color: #404040;
+  text-decoration: none;
 }
 
 .category-list a:hover {
