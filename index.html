@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,45 +10,173 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./css/reset.css" />
-    <link rel="stylesheet" href="./css/iindex.css" />
+    <link rel="stylesheet" href="./css/index.css" />
     <title>Flex 切版任務 - 部落格文章卡片設計</title>
   </head>
   <body>
-    <div class="container">
-      <aside class="sidebar">
-        <ul class="category-list">
-          <li class="active"><a href="#">全部</a></li>
-          <li><a href="#">品牌設計</a></li>
-          <li><a href="#">平面設計</a></li>
-          <li><a href="#">UIUX 設計</a></li>
-          <li><a href="#">網頁設計</a></li>
-          <li><a href="#">設計規範</a></li>
-          <li><a href="#">前端技術</a></li>
-          <li><a href="#">後端架構</a></li>
-          <li><a href="#">AI 趨勢應用</a></li>
+    <div class="nav-bg">
+      <nav class="navbar container">
+        <div class="logo">
+          <img
+            src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/47001d42324ec6a2c7d00cc74ea79d70c57d578a/2026-web-camp/device-pc.svg"
+          />
+        </div>
+
+        <button class="menu-btn">☰</button>
+
+        <ul class="nav-links">
+          <li><a href="#">服務項目</a></li>
+          <li><a href="#">專案作品</a></li>
+          <li><a href="#">部落格</a></li>
+          <li><a href="#">與我聯絡</a></li>
         </ul>
-      </aside>
+      </nav>
+    </div>
 
-      <main class="article-list">
-        <div class="card template">
-          <div class="card-img">
-            <img src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/015dd339d657d3c861618d8d633f920c6b6da4f0/2026-web-camp/blog_1.png" alt="圖片1" />
-          </div>
+    <div class="hero">
+      <picture>
+        <source
+          media="(max-width: 768px)"
+          srcset="
+            https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/mobile/blog_banner.png?raw=true
+          "
+        />
+        <img
+          src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/blog_banner.png?raw=true"
+          alt="Banner"
+        />
+      </picture>
 
-          <div class="card-content">
-            <p class="tag">UIUX 設計・網頁設計・前端技術</p>
+      <h1 class="hero-h1">
+        BLOGS<br />
+        <span class="span">部落格</span>
+      </h1>
 
-            <h2 class="title">網頁裡的微互動藝術：利用 CSS 與 JS 動畫為諮詢網站注入靈魂並提升用戶轉化率</h2>
+      <p>BLOG</p>
+    </div>
 
-            <div class="meta">
-              <span>Oct 16, 2022</span>
-              <span>👁 110 views</span>
-              <span>🔗 2 shares</span>
+    <section class="blog-section">
+      <div class="container">
+        <aside class="sidebar">
+          <ul class="category-list">
+            <li class="active"><a href="#">全部</a></li>
+            <li><a href="#">品牌設計</a></li>
+            <li><a href="#">平面設計</a></li>
+            <li><a href="#">UIUX 設計</a></li>
+            <li><a href="#">網頁設計</a></li>
+            <li><a href="#">設計規範</a></li>
+            <li><a href="#">前端技術</a></li>
+            <li><a href="#">後端架構</a></li>
+            <li><a href="#">AI 趨勢應用</a></li>
+          </ul>
+        </aside>
+
+        <main class="article-list">
+          <div class="card template">
+            <div class="card-img">
+              <img
+                src="https://raw.githubusercontent.com/hexschool/2022-web-layout-training/015dd339d657d3c861618d8d633f920c6b6da4f0/2026-web-camp/blog_1.png"
+                alt="圖片1"
+              />
+            </div>
+
+            <div class="card-content">
+              <p class="tag">UIUX 設計・網頁設計・前端技術</p>
+
+              <h2 class="title">
+                網頁裡的微互動藝術：利用 CSS 與 JS
+                動畫為諮詢網站注入靈魂並提升用戶轉化率
+              </h2>
+
+              <div class="meta">
+                <span>Oct 16, 2022</span>
+                <span>👁 110 views</span>
+                <span>🔗 2 shares</span>
+              </div>
             </div>
           </div>
+        </main>
+      </div>
+    </section>
+
+    <section class="subscribe">
+      <div class="container">
+        <div class="subscribe-img">
+          <img
+            src="https://github.com/hexschool/2022-web-layout-training/blob/main/2026-web-camp/subscription.png?raw=true"
+            alt="email"
+          />
         </div>
-      </main>
+
+        <div class="subscribe-content">
+          <div class="subscribe-text">
+            <p>電子報訂閱</p>
+            <h2>SUBSCRIPTION</h2>
+            <p>
+              你也在追求設計美感與技術落地的完美平衡嗎？作為資深設計師兼工程師，我深知跨領域協作的痛點。訂閱電子報，我將分享如何利用
+              AI 工具提升產能！
+            </p>
+          </div>
+          <form class="subscribe-form">
+            <input type="email" placeholder="電子信箱" required />
+            <button type="submit">送出</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+   <section class="contact">
+  <div class="container">
+
+    <div class="contact-info">
+      <p class="contact-subtitle">與我聯絡</p>
+
+      <h2 class="contact-title">
+        CONTACT
+      </h2>
+
+      <p class="contact-desc">
+        若有數位產品設計和開發相關問題<br>
+        歡迎填寫表單 或 直接與我聯絡！
+      </p>
+
+      <div class="social-list">
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-line"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+
+      <a href="mailto:service@hexschool.com" class="contact-mail">
+        ✉ service@hexschool.com
+      </a>
     </div>
+
+    <form class="contact-form">
+
+      <div class="row">
+        <input type="text" placeholder="姓名">
+        <input type="tel" placeholder="手機號碼">
+      </div>
+
+      <input
+        type="email"
+        placeholder="電子信箱"
+        class="full-width"
+      >
+
+      <textarea
+        placeholder="備註"
+        rows="6"
+      ></textarea>
+
+      <button type="submit">
+        送出
+      </button>
+
+    </form>
+
+  </div>
+</section>
 
     <script src="./js/index.js"></script>
   </body>

@@ -45,6 +45,13 @@ const data = [
   }
 ];
 
+const menuBtn = document.querySelector(".menu-btn");
+const navLinks = document.querySelector(".nav-links");
+
+menuBtn.addEventListener("click", () => {
+  navLinks.classList.toggle("active");
+});
+
 function render(listData) {
   container.innerHTML = listData.map(item => `
     <div class="card">
